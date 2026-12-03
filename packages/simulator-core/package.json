@@ -5,7 +5,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "vitest --no-file-parallelism",
+    "test": "vitest --no-file-parallelism"
   },
   "paths": {
     "@": "./src",
